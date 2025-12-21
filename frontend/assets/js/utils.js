@@ -1,4 +1,4 @@
-/**
+﻿/**
  * Utility Functions
  * Helper functions used throughout the application
  * 
@@ -222,7 +222,7 @@ const Utils = {
      * @returns {string}
      */
     formatCurrency(amount, currency = 'PHP') {
-        if (amount === null || amount === undefined) return '₱0.00';
+        if (amount === null || amount === undefined) return 'â‚±0.00';
         return new Intl.NumberFormat('en-PH', {
             style: 'currency',
             currency: currency
@@ -947,11 +947,7 @@ const Utils = {
 
             // User statuses
             'Active': 'badge-success',
-<<<<<<< HEAD
             'Inactive': 'badge-warning',
-=======
-            'Inactive': 'badge-gray',
->>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
             'Banned': 'badge-danger'
         };
 

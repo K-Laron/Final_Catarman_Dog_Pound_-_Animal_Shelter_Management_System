@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 /**
  * User Controller
  * Handles user management, profile, and role operations
@@ -806,8 +806,6 @@ class UserController extends BaseController {
         
         Response::success(null, "Password changed successfully");
     }
-<<<<<<< HEAD
-
     /**
      * Delete own account
      * DELETE /profile
@@ -851,15 +849,6 @@ class UserController extends BaseController {
         Response::success(null, "Account deleted successfully");
     }
     
-=======
-    
-    /**
-     * Upload profile avatar
-     * POST /profile/avatar
-     * 
-     * @return void
-     */
->>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     /**
      * Upload profile avatar
      * POST /profile/avatar

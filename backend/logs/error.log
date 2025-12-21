@@ -1,4 +1,4 @@
-[20-Dec-2025 05:27:46 Asia/Manila] DEBUG: Raw JSON Input: {\
+﻿[20-Dec-2025 05:27:46 Asia/Manila] DEBUG: Raw JSON Input: {\
 [20-Dec-2025 05:27:46 Asia/Manila] DEBUG: Decoded Data: 
 [20-Dec-2025 05:28:25 Asia/Manila] DEBUG: Raw JSON Input: {"email":"admin@catarmandogpound.com","password":"admin123"}
 [20-Dec-2025 05:28:25 Asia/Manila] DEBUG: Decoded Data: Array

@@ -1,4 +1,4 @@
-/**
+﻿/**
  * Card Component
  * Reusable card components
  * 
@@ -88,26 +88,16 @@ const Card = {
     /**
      * Render animal card
      * @param {Object} animal
-<<<<<<< HEAD
      * @param {Object} options
      * @returns {string}
      */
     animal(animal, options = {}) {
         const { square = false } = options;
-=======
-     * @returns {string}
-     */
-    animal(animal) {
->>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
         const statusClass = Utils.getStatusBadgeClass(animal.Current_Status);
         const imageUrl = animal.Image_URL || 'assets/images/placeholder-animal.svg';
 
         return `
-<<<<<<< HEAD
             <div class="card card-hover animal-card ${square ? 'square' : ''}" onclick="Router.navigate('/animals/${animal.AnimalID}')">
-=======
-            <div class="card card-hover animal-card" onclick="Router.navigate('/animals/${animal.AnimalID}')">
->>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
                 <div class="animal-card-image">
                     <img src="${imageUrl}" alt="${animal.Name}" onerror="this.src='assets/images/placeholder-animal.svg'">
                     <span class="badge ${statusClass}" style="position: absolute; top: 12px; right: 12px;">
@@ -120,7 +110,7 @@ const Card = {
                         <span class="badge badge-gray">${animal.Type}</span>
                     </div>
                     <p class="text-secondary" style="font-size: var(--text-sm); margin-bottom: 12px;">
-                        ${animal.Breed || 'Unknown breed'} • ${animal.Gender} • ${animal.Age_Group || 'Unknown age'}
+                        ${animal.Breed || 'Unknown breed'} â€¢ ${animal.Gender} â€¢ ${animal.Age_Group || 'Unknown age'}
                     </p>
                     <div class="flex items-center justify-between">
                         <span class="text-tertiary" style="font-size: var(--text-xs);">
@@ -185,7 +175,7 @@ const Card = {
                         <div>
                             <h4 style="font-weight: var(--font-semibold);">${request.Animal_Name}</h4>
                             <p class="text-secondary" style="font-size: var(--text-sm);">
-                                ${request.Animal_Type} • ${request.Breed || 'Unknown breed'}
+                                ${request.Animal_Type} â€¢ ${request.Breed || 'Unknown breed'}
                             </p>
                         </div>
                         <span class="badge ${statusClass}">${request.Status}</span>
@@ -263,18 +253,18 @@ const Card = {
      */
     activity(activity) {
         const iconMap = {
-            'LOGIN': '🔐',
-            'CREATE_ANIMAL': '🐕',
-            'UPDATE_ANIMAL': '✏️',
-            'CREATE_ADOPTION': '📝',
-            'PROCESS_ADOPTION': '✅',
-            'CREATE_MEDICAL': '💉',
-            'ADJUST_INVENTORY': '📦',
-            'CREATE_INVOICE': '💰',
-            'RECORD_PAYMENT': '💳'
+            'LOGIN': 'ðŸ”',
+            'CREATE_ANIMAL': 'ðŸ•',
+            'UPDATE_ANIMAL': 'âœï¸',
+            'CREATE_ADOPTION': 'ðŸ“',
+            'PROCESS_ADOPTION': 'âœ…',
+            'CREATE_MEDICAL': 'ðŸ’‰',
+            'ADJUST_INVENTORY': 'ðŸ“¦',
+            'CREATE_INVOICE': 'ðŸ’°',
+            'RECORD_PAYMENT': 'ðŸ’³'
         };
 
-        const icon = iconMap[activity.Action_Type] || '📌';
+        const icon = iconMap[activity.Action_Type] || 'ðŸ“Œ';
 
         return `
             <div class="flex items-start gap-3 p-3 rounded-lg hover:bg-hover" style="transition: background-color 0.2s;">
@@ -328,7 +318,7 @@ const Card = {
      */
     empty(options = {}) {
         const {
-            icon = '📭',
+            icon = 'ðŸ“­',
             title = 'No data found',
             description = 'There are no items to display.',
             action = null

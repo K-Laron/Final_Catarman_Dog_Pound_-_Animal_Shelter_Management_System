@@ -1,4 +1,4 @@
-/**
+﻿/**
  * Profile Page
  * User profile management
  * 
@@ -84,7 +84,6 @@ const ProfilePage = {
             if (response.success) {
                 this.user = response.data;
 
-<<<<<<< HEAD
                 // Update global auth state to sync header/sidebar
                 try {
                     Auth.updateUserProfile(this.user);
@@ -92,34 +91,6 @@ const ProfilePage = {
                     console.warn('Failed to sync auth state:', e);
                 }
 
-=======
->>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
-                // DEBUG: Check if vet details exist
-                if (this.user.Role_Name === 'Veterinarian') {
-                    if (this.user.veterinarian_details) {
-                        // console.log('Vet details loaded:', this.user.veterinarian_details);
-                    } else {
-                        Toast.warning('Debug: No veterinarian details found in profile response');
-                    }
-                }
-
-                this.renderProfileCard();
-                this.renderQuickStats();
-                this.renderPersonalInfoTab();
-            }
-        } catch (error) {
-            console.error('Failed to load profile:', error);
-<<<<<<< HEAD
-
-            // If user is not found (404), likely deleted account
-            if (error.status === 404) {
-                Toast.error('Account not found. Logging out...');
-                setTimeout(() => Auth.logout(), 1500);
-                return;
-            }
-
-=======
->>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
             Toast.error('Failed to load profile');
         }
     },
@@ -439,7 +410,7 @@ const ProfilePage = {
                                 </div>
                                 <div>
                                     <p class="font-medium">Current Session</p>
-                                    <p class="text-tertiary text-sm">This device • Active now</p>
+                                    <p class="text-tertiary text-sm">This device â€¢ Active now</p>
                                 </div>
                             </div>
                             <span class="badge badge-success">Active</span>
@@ -571,7 +542,7 @@ const ProfilePage = {
                 if (this.activityLog.length === 0) {
                     container.innerHTML = `
                         <div class="empty-state py-8">
-                            <div class="text-4xl mb-4">📋</div>
+                            <div class="text-4xl mb-4">ðŸ“‹</div>
                             <p class="text-secondary">No activity recorded yet</p>
                         </div>
                     `;
@@ -670,20 +641,7 @@ const ProfilePage = {
                     <h4 class="font-semibold mb-4">Notifications</h4>
                     
                     <div class="space-y-4">
-<<<<<<< HEAD
 
-=======
-                        <div class="flex items-center justify-between">
-                            <div>
-                                <p class="font-medium">Email Notifications</p>
-                                <p class="text-secondary text-sm">Receive email updates about your account</p>
-                            </div>
-                            <label class="toggle">
-                                <input type="checkbox" name="email_notifications" ${preferences.email_notifications !== false ? 'checked' : ''}>
-                                <span class="toggle-slider"></span>
-                            </label>
-                        </div>
->>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
                         
                         <div class="flex items-center justify-between">
                             <div>

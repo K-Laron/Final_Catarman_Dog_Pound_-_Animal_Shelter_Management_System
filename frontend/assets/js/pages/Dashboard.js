@@ -1,4 +1,4 @@
-/**
+﻿/**
  * Dashboard Page
  * Main dashboard with statistics and activity feed
  * 
@@ -35,154 +35,8 @@ const DashboardPage = {
      */
     async render() {
         if (Auth.isAdopter()) {
-<<<<<<< HEAD
             // Update header title
             Store.setCurrentPage('dashboard', 'Adoption Hub');
-=======
->>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
-            return this.renderAdopterView();
-        }
-
-        return `
-            <div class="page-header">
-                <div>
-                    <h1 class="page-title">Dashboard</h1>
-                    <p class="page-subtitle">Welcome back! Here's what's happening today.</p>
-                </div>
-                <div class="page-actions">
-                    <button class="btn btn-secondary" onclick="DashboardPage.refresh()">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"></polyline><polyline points="1 20 1 14 7 14"></polyline><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
-                        Refresh
-                    </button>
-                </div>
-            </div>
-            
-            <!-- Stats Grid -->
-            <div id="stats-container" class="stats-grid">
-                ${Loading.skeleton('stats', { count: 4 })}
-            </div>
-            
-            <!-- Main Content Grid -->
-            <div class="content-grid mt-8">
-                <!-- Left Column -->
-                <div class="flex flex-col gap-6">
-                    <!-- Charts -->
-                    <div class="card">
-                        <div class="card-header">
-                            <h3 class="card-title">Intake Overview</h3>
-                            <div class="tabs-pills" id="chart-tabs">
-                                <button class="tab active" data-period="week">Week</button>
-                                <button class="tab" data-period="month">Month</button>
-                                <button class="tab" data-period="year">Year</button>
-                            </div>
-                        </div>
-                        <div class="card-body">
-                            <div style="height: 300px;">
-                                <canvas id="intake-chart"></canvas>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Recent Animals -->
-                    <div class="card">
-                        <div class="card-header">
-                            <h3 class="card-title">Recent Animals</h3>
-                            <a href="/animals" class="btn btn-ghost btn-sm">View All</a>
-                        </div>
-                        <div class="card-body p-0" id="recent-animals">
-                            ${Loading.skeleton('list', { items: 5 })}
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Right Column -->
-                <div class="flex flex-col gap-6">
-                    <!-- Status Distribution -->
-                    <div class="card">
-                        <div class="card-header">
-                            <h3 class="card-title">Animal Status</h3>
-                        </div>
-                        <div class="card-body">
-                            <div style="height: 200px;">
-                                <canvas id="status-chart"></canvas>
-                            </div>
-                            <div id="status-legend" class="mt-4"></div>
-                        </div>
-                    </div>
-                    
-                    <!-- Pending Adoptions -->
-                    ${Auth.isStaff() ? `
-                        <div class="card">
-                            <div class="card-header">
-                                <h3 class="card-title">Pending Adoptions</h3>
-                                <a href="/adoptions" class="btn btn-ghost btn-sm">View All</a>
-                            </div>
-                            <div class="card-body p-0" id="pending-adoptions">
-                                ${Loading.skeleton('list', { items: 3 })}
-                            </div>
-                        </div>
-                    ` : ''}
-                    
-                    <!-- Quick Actions -->
-                    <div class="card">
-                        <div class="card-header">
-                            <h3 class="card-title">Quick Actions</h3>
-                        </div>
-                        <div class="card-body">
-                            <div class="grid grid-cols-2 gap-3">
-                                ${Auth.isStaff() ? `
-                                    <button class="btn btn-secondary" onclick="Router.navigate('/animals'); setTimeout(() => AnimalsPage.showAddModal(), 300)">
-                                        Add Animal
-                                    </button>
-                                    <button class="btn btn-secondary" onclick="Router.navigate('/medical'); setTimeout(() => MedicalPage.showAddModal(), 300)">
-                                        Medical Record
-                                    </button>
-                                ` : ''}
-                                <button class="btn btn-secondary" onclick="Router.navigate('/animals')">
-                                    Browse Animals
-                                </button>
-                                <button class="btn btn-secondary" onclick="Router.navigate('/adoptions')">
-                                    My Adoptions
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Activity Feed -->
-                    <div class="card">
-                        <div class="card-header">
-                            <h3 class="card-title">Recent Activity</h3>
-                        </div>
-                        <div class="card-body p-0" id="activity-feed">
-                            ${Loading.skeleton('list', { items: 5, hasSubtitle: true })}
-                        </div>
-                        <div class="card-footer p-2 text-center border-t border-color" id="activity-footer" style="display: none;">
-                            <button class="btn btn-ghost btn-sm w-full" onclick="DashboardPage.toggleActivityFeed()">
-                                <span id="activity-toggle-text">Show More</span>
-                            </button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        `;
-    },
-
-    /**
-     * Render the page for Adopters
-     */
-    renderAdopterView() {
-        return `
-            <div class="page-header">
-                <div>
-<<<<<<< HEAD
-                <h1 class="page-title">Explore!</h1>
-                <p class="page-subtitle">Find your new best friend today.</p>
-            </div>
-=======
-                    <h1 class="page-title">Welcome back!</h1>
-                    <p class="page-subtitle">Find your new best friend today.</p>
-                </div>
->>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
             </div>
 
             <!-- Featured/Recent Animals -->
@@ -191,11 +45,7 @@ const DashboardPage = {
                     <h2 class="text-xl font-bold">Newest Arrivals</h2>
                     <a href="/animals" class="btn btn-ghost btn-sm">Browse All</a>
                 </div>
-<<<<<<< HEAD
                 <div id="adopter-animals-grid" class="grid grid-cols-4 gap-6">
-=======
-                <div id="adopter-animals-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
->>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
                     ${Loading.skeleton('card', { count: 4 })}
                 </div>
             </div>
@@ -332,11 +182,7 @@ const DashboardPage = {
             return;
         }
 
-<<<<<<< HEAD
         container.innerHTML = this.data.recentAnimals.map(animal => Card.animal(animal, { square: true })).join('');
-=======
-        container.innerHTML = this.data.recentAnimals.map(animal => Card.animal(animal)).join('');
->>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     },
 
     /**
@@ -488,7 +334,7 @@ const DashboardPage = {
                 </div>
                 <div class="flex-1 min-w-0">
                     <h4 class="font-semibold truncate">${animal.Name}</h4>
-                    <p class="text-secondary text-sm">${animal.Breed || animal.Type} • ${animal.Gender}</p>
+                    <p class="text-secondary text-sm">${animal.Breed || animal.Type} â€¢ ${animal.Gender}</p>
                 </div>
                 <span class="badge ${Utils.getStatusBadgeClass(animal.Current_Status)}">${animal.Current_Status}</span>
             </div>

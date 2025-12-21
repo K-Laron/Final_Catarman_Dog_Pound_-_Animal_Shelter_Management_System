@@ -1,4 +1,4 @@
-/**
+﻿/**
  * Sidebar Component
  * Main navigation sidebar
  * 
@@ -18,7 +18,6 @@ const Sidebar = {
                     label: 'Dashboard',
                     icon: 'home',
                     path: '/dashboard',
-<<<<<<< HEAD
                     roles: ['Admin', 'Staff', 'Veterinarian']
                 },
                 {
@@ -27,9 +26,6 @@ const Sidebar = {
                     icon: 'home',
                     path: '/dashboard',
                     roles: ['Adopter']
-=======
-                    roles: ['Admin', 'Staff', 'Veterinarian', 'Adopter']
->>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
                 },
                 {
                     id: 'animals',
