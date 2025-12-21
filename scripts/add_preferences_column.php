@@ -1,6 +1,6 @@
-<?php
+﻿<?php
 // Define necessary constants for the application to bootstrap properly
-define('BASE_PATH', __DIR__ . '/backend');
+define('BASE_PATH', __DIR__ . '/../backend');
 define('APP_PATH', BASE_PATH . '/app');
 define('PUBLIC_PATH', BASE_PATH . '/public');
 define('APP_ENV', 'development');

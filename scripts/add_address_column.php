@@ -1,6 +1,6 @@
-<?php
+﻿<?php
 // Script to add Address column to Users table
-define('BASE_PATH', __DIR__ . '/backend');
+define('BASE_PATH', __DIR__ . '/../backend');
 define('APP_PATH', __DIR__ . '/backend/app');
 define('PUBLIC_PATH', __DIR__ . '/frontend');
 

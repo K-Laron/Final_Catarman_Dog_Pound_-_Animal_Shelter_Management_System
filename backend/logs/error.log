@@ -13990,3 +13990,4 @@ Stack trace:
 
 =======
 >>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
+[22-Dec-2025 00:05:19 Asia/Manila] Application Error: syntax error, unexpected token "<<", expecting end of file in C:\Users\TESS LARON\Desktop\dogpound\backend\app\api\users.php on line 49
