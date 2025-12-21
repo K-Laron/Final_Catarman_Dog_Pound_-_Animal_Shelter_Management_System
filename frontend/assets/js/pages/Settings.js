@@ -10,17 +10,29 @@ const SettingsPage = {
      * Settings data
      */
     settings: {},
+<<<<<<< HEAD
 
+=======
+    
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     /**
      * Current tab
      */
     currentTab: 'general',
+<<<<<<< HEAD
 
+=======
+    
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     /**
      * Activity logs
      */
     activityLogs: [],
+<<<<<<< HEAD
 
+=======
+    
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     /**
      * Render the page
      * @returns {string}
@@ -39,7 +51,11 @@ const SettingsPage = {
                 </div>
             `;
         }
+<<<<<<< HEAD
 
+=======
+        
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
         return `
             <div class="page-header">
                 <div>
@@ -102,26 +118,42 @@ const SettingsPage = {
             </div>
         `;
     },
+<<<<<<< HEAD
 
+=======
+    
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     /**
      * After render callback
      */
     async afterRender() {
         if (!Auth.isAdmin()) return;
+<<<<<<< HEAD
 
+=======
+        
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
         await this.loadSettings();
         this.setupEventListeners();
         this.renderCurrentTab();
         this.addStyles();
     },
+<<<<<<< HEAD
 
+=======
+    
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     /**
      * Load settings
      */
     async loadSettings() {
         try {
             const response = await API.get('/settings');
+<<<<<<< HEAD
 
+=======
+            
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
             if (response.success) {
                 this.settings = response.data || {};
             }
@@ -130,7 +162,11 @@ const SettingsPage = {
             this.settings = this.getDefaultSettings();
         }
     },
+<<<<<<< HEAD
 
+=======
+    
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     /**
      * Get default settings
      * @returns {Object}
@@ -182,7 +218,11 @@ const SettingsPage = {
             }
         };
     },
+<<<<<<< HEAD
 
+=======
+    
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     /**
      * Setup event listeners
      */
@@ -200,7 +240,11 @@ const SettingsPage = {
             });
         }
     },
+<<<<<<< HEAD
 
+=======
+    
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     /**
      * Render current tab
      */
@@ -235,16 +279,26 @@ const SettingsPage = {
                 break;
         }
     },
+<<<<<<< HEAD
 
+=======
+    
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     /**
      * Render general settings
      */
     renderGeneralSettings() {
         const container = document.getElementById('settings-content');
         if (!container) return;
+<<<<<<< HEAD
 
         const settings = this.settings.general || {};
 
+=======
+        
+        const settings = this.settings.general || {};
+        
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
         container.innerHTML = `
             <h3 class="font-semibold text-lg mb-6">General Settings</h3>
             
@@ -290,19 +344,32 @@ const SettingsPage = {
                 ${this.renderSaveButton('general')}
             </form>
         `;
+<<<<<<< HEAD
 
         this.setupFormHandler('general-settings-form', 'general');
     },
 
+=======
+        
+        this.setupFormHandler('general-settings-form', 'general');
+    },
+    
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     /**
      * Render shelter settings
      */
     renderShelterSettings() {
         const container = document.getElementById('settings-content');
         if (!container) return;
+<<<<<<< HEAD
 
         const settings = this.settings.shelter || {};
 
+=======
+        
+        const settings = this.settings.shelter || {};
+        
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
         container.innerHTML = `
             <h3 class="font-semibold text-lg mb-6">Shelter Information</h3>
             
@@ -346,19 +413,32 @@ const SettingsPage = {
                 ${this.renderSaveButton('shelter')}
             </form>
         `;
+<<<<<<< HEAD
 
         this.setupFormHandler('shelter-settings-form', 'shelter');
     },
 
+=======
+        
+        this.setupFormHandler('shelter-settings-form', 'shelter');
+    },
+    
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     /**
      * Render adoption settings
      */
     renderAdoptionSettings() {
         const container = document.getElementById('settings-content');
         if (!container) return;
+<<<<<<< HEAD
 
         const settings = this.settings.adoption || {};
 
+=======
+        
+        const settings = this.settings.adoption || {};
+        
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
         container.innerHTML = `
             <h3 class="font-semibold text-lg mb-6">Adoption Settings</h3>
             
@@ -415,19 +495,32 @@ const SettingsPage = {
                 ${this.renderSaveButton('adoption')}
             </form>
         `;
+<<<<<<< HEAD
 
         this.setupFormHandler('adoption-settings-form', 'adoption');
     },
 
+=======
+        
+        this.setupFormHandler('adoption-settings-form', 'adoption');
+    },
+    
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     /**
      * Render fees settings
      */
     renderFeesSettings() {
         const container = document.getElementById('settings-content');
         if (!container) return;
+<<<<<<< HEAD
 
         const settings = this.settings.fees || {};
 
+=======
+        
+        const settings = this.settings.fees || {};
+        
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
         container.innerHTML = `
             <h3 class="font-semibold text-lg mb-6">Fees & Pricing</h3>
             
@@ -512,25 +605,51 @@ const SettingsPage = {
                 ${this.renderSaveButton('fees')}
             </form>
         `;
+<<<<<<< HEAD
 
         this.setupFormHandler('fees-settings-form', 'fees');
     },
 
+=======
+        
+        this.setupFormHandler('fees-settings-form', 'fees');
+    },
+    
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     /**
      * Render notification settings
      */
     renderNotificationSettings() {
         const container = document.getElementById('settings-content');
         if (!container) return;
+<<<<<<< HEAD
 
         const settings = this.settings.notifications || {};
 
+=======
+        
+        const settings = this.settings.notifications || {};
+        
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
         container.innerHTML = `
             <h3 class="font-semibold text-lg mb-6">Notification Settings</h3>
             
             <form id="notification-settings-form">
                 <div class="space-y-6">
+<<<<<<< HEAD
 
+=======
+                    <div class="flex items-center justify-between p-4 bg-secondary rounded-lg">
+                        <div>
+                            <p class="font-medium">Email Notifications</p>
+                            <p class="text-secondary text-sm">Send email notifications to users</p>
+                        </div>
+                        <label class="toggle">
+                            <input type="checkbox" name="email_enabled" ${settings.email_enabled !== false ? 'checked' : ''}>
+                            <span class="toggle-slider"></span>
+                        </label>
+                    </div>
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
                     
                     <div class="flex items-center justify-between p-4 bg-secondary rounded-lg">
                         <div>
@@ -606,19 +725,32 @@ const SettingsPage = {
                 ${this.renderSaveButton('notifications')}
             </form>
         `;
+<<<<<<< HEAD
 
         this.setupFormHandler('notification-settings-form', 'notifications');
     },
 
+=======
+        
+        this.setupFormHandler('notification-settings-form', 'notifications');
+    },
+    
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     /**
      * Render email settings
      */
     renderEmailSettings() {
         const container = document.getElementById('settings-content');
         if (!container) return;
+<<<<<<< HEAD
 
         const settings = this.settings.email || {};
 
+=======
+        
+        const settings = this.settings.email || {};
+        
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
         container.innerHTML = `
             <h3 class="font-semibold text-lg mb-6">Email Configuration</h3>
             
@@ -696,17 +828,28 @@ const SettingsPage = {
                 </div>
             </form>
         `;
+<<<<<<< HEAD
 
         this.setupFormHandler('email-settings-form', 'email');
     },
 
+=======
+        
+        this.setupFormHandler('email-settings-form', 'email');
+    },
+    
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     /**
      * Render backup settings
      */
     renderBackupSettings() {
         const container = document.getElementById('settings-content');
         if (!container) return;
+<<<<<<< HEAD
 
+=======
+        
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
         container.innerHTML = `
             <h3 class="font-semibold text-lg mb-6">Backup & Data Management</h3>
             
@@ -786,7 +929,11 @@ const SettingsPage = {
                 </div>
             </div>
         `;
+<<<<<<< HEAD
 
+=======
+        
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
         // Setup file input handler
         const fileInput = document.getElementById('backup-file');
         if (fileInput) {
@@ -799,14 +946,22 @@ const SettingsPage = {
             });
         }
     },
+<<<<<<< HEAD
 
+=======
+    
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     /**
      * Render activity logs
      */
     async renderActivityLogs() {
         const container = document.getElementById('settings-content');
         if (!container) return;
+<<<<<<< HEAD
 
+=======
+        
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
         container.innerHTML = `
             <div class="flex items-center justify-between mb-6">
                 <h3 class="font-semibold text-lg">Activity Logs</h3>
@@ -830,16 +985,26 @@ const SettingsPage = {
             
             <div id="logs-pagination" class="mt-6"></div>
         `;
+<<<<<<< HEAD
 
         await this.loadActivityLogs();
 
+=======
+        
+        await this.loadActivityLogs();
+        
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
         // Setup filter
         const filter = document.getElementById('log-filter');
         if (filter) {
             filter.addEventListener('change', () => this.loadActivityLogs(1, filter.value));
         }
     },
+<<<<<<< HEAD
 
+=======
+    
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     /**
      * Load activity logs
      * @param {number} page
@@ -848,6 +1013,7 @@ const SettingsPage = {
     async loadActivityLogs(page = 1, filter = '') {
         const container = document.getElementById('logs-container');
         if (!container) return;
+<<<<<<< HEAD
 
         try {
             const params = { page, per_page: 20 };
@@ -859,6 +1025,19 @@ const SettingsPage = {
                 this.activityLogs = response.data.data || response.data;
                 const pagination = response.data.pagination || { page: 1, total: this.activityLogs.length, per_page: 20 };
 
+=======
+        
+        try {
+            const params = { page, per_page: 20 };
+            if (filter) params.action_pattern = filter;
+            
+            const response = await API.system.logs(params);
+            
+            if (response.success) {
+                this.activityLogs = response.data.data || response.data;
+                const pagination = response.data.pagination || { page: 1, total: this.activityLogs.length, per_page: 20 };
+                
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
                 if (this.activityLogs.length === 0) {
                     container.innerHTML = `
                         <div class="empty-state py-8">
@@ -868,7 +1047,11 @@ const SettingsPage = {
                     `;
                     return;
                 }
+<<<<<<< HEAD
 
+=======
+                
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
                 container.innerHTML = `
                     <div class="table-container">
                         <table class="table">
@@ -902,7 +1085,11 @@ const SettingsPage = {
                         </table>
                     </div>
                 `;
+<<<<<<< HEAD
 
+=======
+                
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
                 // Render pagination
                 this.renderLogsPagination(pagination, filter);
             }
@@ -914,7 +1101,11 @@ const SettingsPage = {
             `;
         }
     },
+<<<<<<< HEAD
 
+=======
+    
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     /**
      * Render logs pagination
      * @param {Object} pagination
@@ -923,15 +1114,26 @@ const SettingsPage = {
     renderLogsPagination(pagination, filter) {
         const container = document.getElementById('logs-pagination');
         if (!container) return;
+<<<<<<< HEAD
 
         const { page, total, per_page } = pagination;
         const totalPages = Math.ceil(total / per_page);
 
+=======
+        
+        const { page, total, per_page } = pagination;
+        const totalPages = Math.ceil(total / per_page);
+        
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
         if (totalPages <= 1) {
             container.innerHTML = `<p class="text-secondary text-sm">Showing ${total} log${total !== 1 ? 's' : ''}</p>`;
             return;
         }
+<<<<<<< HEAD
 
+=======
+        
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
         container.innerHTML = `
             <div class="flex items-center justify-between">
                 <p class="text-secondary text-sm">Showing ${(page - 1) * per_page + 1} to ${Math.min(page * per_page, total)} of ${total} logs</p>
@@ -947,25 +1149,41 @@ const SettingsPage = {
             </div>
         `;
     },
+<<<<<<< HEAD
 
+=======
+    
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     /**
      * Render system info
      */
     async renderSystemInfo() {
         const container = document.getElementById('settings-content');
         if (!container) return;
+<<<<<<< HEAD
 
+=======
+        
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
         container.innerHTML = `
             <h3 class="font-semibold text-lg mb-6">System Information</h3>
             <div id="system-info-content">
                 ${Loading.skeleton('list', { items: 8, hasAvatar: false })}
             </div>
         `;
+<<<<<<< HEAD
 
         try {
             const response = await API.system.info();
             const info = response.success ? response.data : {};
 
+=======
+        
+        try {
+            const response = await API.system.info();
+            const info = response.success ? response.data : {};
+            
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
             document.getElementById('system-info-content').innerHTML = `
                 <div class="space-y-6">
                     <!-- Application Info -->
@@ -1073,7 +1291,11 @@ const SettingsPage = {
             `;
         }
     },
+<<<<<<< HEAD
 
+=======
+    
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     /**
      * Render save button
      * @param {string} section
@@ -1084,7 +1306,11 @@ const SettingsPage = {
         if (inline) {
             return `<button type="submit" class="btn btn-primary">Save Settings</button>`;
         }
+<<<<<<< HEAD
 
+=======
+        
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
         return `
             <div class="flex justify-end mt-6 pt-6 border-t">
                 <button type="submit" class="btn btn-primary">
@@ -1093,7 +1319,11 @@ const SettingsPage = {
             </div>
         `;
     },
+<<<<<<< HEAD
 
+=======
+    
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     /**
      * Setup form handler
      * @param {string} formId
@@ -1102,13 +1332,21 @@ const SettingsPage = {
     setupFormHandler(formId, section) {
         const form = document.getElementById(formId);
         if (!form) return;
+<<<<<<< HEAD
 
+=======
+        
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
         form.addEventListener('submit', async (e) => {
             e.preventDefault();
             await this.saveSettings(section, Form.getData(form));
         });
     },
+<<<<<<< HEAD
 
+=======
+    
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     /**
      * Save settings
      * @param {string} section
@@ -1117,12 +1355,21 @@ const SettingsPage = {
     async saveSettings(section, data) {
         const form = document.getElementById(`${section}-settings-form`);
         const submitBtn = form?.querySelector('button[type="submit"]');
+<<<<<<< HEAD
 
         try {
             if (submitBtn) Loading.setButtonLoading(submitBtn, true, 'Saving...');
 
             const response = await API.put(`/settings/${section}`, data);
 
+=======
+        
+        try {
+            if (submitBtn) Loading.setButtonLoading(submitBtn, true, 'Saving...');
+            
+            const response = await API.put(`/settings/${section}`, data);
+            
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
             if (response.success) {
                 Toast.success('Settings saved successfully');
                 this.settings[section] = { ...this.settings[section], ...data };
@@ -1133,12 +1380,17 @@ const SettingsPage = {
             if (submitBtn) Loading.setButtonLoading(submitBtn, false);
         }
     },
+<<<<<<< HEAD
 
+=======
+    
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     /**
      * Test email configuration
      */
     async testEmail() {
         const loadingModal = Modal.loading('Testing email connection...');
+<<<<<<< HEAD
 
         try {
             const form = document.getElementById('email-settings-form');
@@ -1148,6 +1400,17 @@ const SettingsPage = {
 
             loadingModal.close();
 
+=======
+        
+        try {
+            const form = document.getElementById('email-settings-form');
+            const data = Form.getData(form);
+            
+            const response = await API.post('/settings/email/test', data);
+            
+            loadingModal.close();
+            
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
             if (response.success) {
                 Toast.success('Email test successful! Check your inbox.');
             } else {
@@ -1158,7 +1421,11 @@ const SettingsPage = {
             Toast.error(error.message || 'Failed to test email');
         }
     },
+<<<<<<< HEAD
 
+=======
+    
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     /**
      * Create backup
      */
@@ -1167,6 +1434,7 @@ const SettingsPage = {
             'This will create a backup of your entire database. The download will start automatically.',
             'Create Backup'
         );
+<<<<<<< HEAD
 
         if (!confirmed) return;
 
@@ -1180,6 +1448,21 @@ const SettingsPage = {
 
             loadingModal.close();
 
+=======
+        
+        if (!confirmed) return;
+        
+        const loadingModal = Modal.loading('Creating backup...');
+        
+        try {
+            Toast.info('Preparing backup file...');
+            
+            // This would typically trigger a download
+            const response = await API.get('/backup/create');
+            
+            loadingModal.close();
+            
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
             if (response.success && response.data.download_url) {
                 window.location.href = response.data.download_url;
                 Toast.success('Backup created successfully');
@@ -1189,7 +1472,11 @@ const SettingsPage = {
             Toast.error(error.message || 'Failed to create backup');
         }
     },
+<<<<<<< HEAD
 
+=======
+    
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     /**
      * Confirm restore
      * @param {File} file
@@ -1199,18 +1486,27 @@ const SettingsPage = {
             `Are you sure you want to restore from "${file.name}"? This will replace ALL current data and cannot be undone.`,
             'Restore Backup'
         );
+<<<<<<< HEAD
 
+=======
+        
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
         if (!confirmed) {
             document.getElementById('backup-file').value = '';
             document.getElementById('selected-file').textContent = 'No file selected';
             return;
         }
+<<<<<<< HEAD
 
+=======
+        
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
         // Double confirmation for safety
         const doubleConfirmed = await Modal.confirm(
             'This is your final warning. All current data will be permanently deleted. Are you absolutely sure?',
             'Final Confirmation'
         );
+<<<<<<< HEAD
 
         if (!doubleConfirmed) return;
 
@@ -1221,6 +1517,18 @@ const SettingsPage = {
 
             loadingModal.close();
 
+=======
+        
+        if (!doubleConfirmed) return;
+        
+        const loadingModal = Modal.loading('Restoring backup...');
+        
+        try {
+            const response = await API.upload('/backup/restore', file, 'backup');
+            
+            loadingModal.close();
+            
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
             if (response.success) {
                 Toast.success('Backup restored successfully. Reloading...');
                 setTimeout(() => window.location.reload(), 2000);
@@ -1230,17 +1538,28 @@ const SettingsPage = {
             Toast.error(error.message || 'Failed to restore backup');
         }
     },
+<<<<<<< HEAD
 
+=======
+    
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     /**
      * Export data
      * @param {string} type
      */
     async exportData(type) {
         Toast.info(`Exporting ${type}...`);
+<<<<<<< HEAD
 
         try {
             const response = await API.get(`/export/${type}`);
 
+=======
+        
+        try {
+            const response = await API.get(`/export/${type}`);
+            
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
             if (response.success && response.data.download_url) {
                 window.location.href = response.data.download_url;
                 Toast.success(`${Utils.capitalize(type)} exported successfully`);
@@ -1254,7 +1573,11 @@ const SettingsPage = {
             Toast.error(error.message || `Failed to export ${type}`);
         }
     },
+<<<<<<< HEAD
 
+=======
+    
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     /**
      * Convert array to CSV
      * @param {Array} data
@@ -1262,9 +1585,15 @@ const SettingsPage = {
      */
     convertToCSV(data) {
         if (!data || data.length === 0) return '';
+<<<<<<< HEAD
 
         const headers = Object.keys(data[0]);
         const rows = data.map(row =>
+=======
+        
+        const headers = Object.keys(data[0]);
+        const rows = data.map(row => 
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
             headers.map(header => {
                 const value = row[header];
                 // Escape quotes and wrap in quotes if contains comma
@@ -1274,19 +1603,33 @@ const SettingsPage = {
                 return value ?? '';
             }).join(',')
         );
+<<<<<<< HEAD
 
         return [headers.join(','), ...rows].join('\n');
     },
 
+=======
+        
+        return [headers.join(','), ...rows].join('\n');
+    },
+    
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     /**
      * Export logs
      */
     async exportLogs() {
         Toast.info('Exporting activity logs...');
+<<<<<<< HEAD
 
         try {
             const response = await API.system.logs({ per_page: 10000 });
 
+=======
+        
+        try {
+            const response = await API.system.logs({ per_page: 10000 });
+            
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
             if (response.success) {
                 const logs = response.data.data || response.data;
                 const csv = this.convertToCSV(logs);
@@ -1297,7 +1640,11 @@ const SettingsPage = {
             Toast.error(error.message || 'Failed to export logs');
         }
     },
+<<<<<<< HEAD
 
+=======
+    
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     /**
      * Clear logs
      */
@@ -1306,12 +1653,21 @@ const SettingsPage = {
             'This will permanently delete all activity logs. This action cannot be undone.',
             'Clear Activity Logs'
         );
+<<<<<<< HEAD
 
         if (!confirmed) return;
 
         try {
             const response = await API.delete('/logs/clear');
 
+=======
+        
+        if (!confirmed) return;
+        
+        try {
+            const response = await API.delete('/logs/clear');
+            
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
             if (response.success) {
                 Toast.success('Activity logs cleared');
                 this.renderActivityLogs();
@@ -1320,14 +1676,22 @@ const SettingsPage = {
             Toast.error(error.message || 'Failed to clear logs');
         }
     },
+<<<<<<< HEAD
 
+=======
+    
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     /**
      * Clear cache
      */
     async clearCache() {
         try {
             const response = await API.post('/system/clear-cache');
+<<<<<<< HEAD
 
+=======
+            
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
             if (response.success) {
                 Toast.success('Cache cleared successfully');
             }
@@ -1335,7 +1699,11 @@ const SettingsPage = {
             Toast.error(error.message || 'Failed to clear cache');
         }
     },
+<<<<<<< HEAD
 
+=======
+    
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     /**
      * Reset system
      */
@@ -1344,12 +1712,21 @@ const SettingsPage = {
             'This will reset ALL settings to their default values. Your data will NOT be affected.',
             'Reset System'
         );
+<<<<<<< HEAD
 
         if (!confirmed) return;
 
         try {
             const response = await API.post('/settings/reset');
 
+=======
+        
+        if (!confirmed) return;
+        
+        try {
+            const response = await API.post('/settings/reset');
+            
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
             if (response.success) {
                 Toast.success('Settings reset to defaults');
                 await this.loadSettings();
@@ -1359,13 +1736,21 @@ const SettingsPage = {
             Toast.error(error.message || 'Failed to reset settings');
         }
     },
+<<<<<<< HEAD
 
+=======
+    
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     /**
      * Add component styles
      */
     addStyles() {
         if (document.getElementById('settings-styles')) return;
+<<<<<<< HEAD
 
+=======
+        
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
         const styles = document.createElement('style');
         styles.id = 'settings-styles';
         styles.textContent = `

@@ -211,10 +211,13 @@ Store.subscribe('pageTitle', (title) => {
     Header.updateTitle(title);
 });
 
+<<<<<<< HEAD
 // Subscribe to user changes
 Store.subscribe('user', () => {
     Header.render();
 });
 
+=======
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
 // Make Header globally available
 window.Header = Header;

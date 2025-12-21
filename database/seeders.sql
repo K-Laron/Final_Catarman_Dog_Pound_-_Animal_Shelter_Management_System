@@ -19,12 +19,19 @@ INSERT INTO Roles (Role_Name) VALUES
 -- =====================================================
 
 -- Admin User (Password: admin123)
+<<<<<<< HEAD
 INSERT INTO Users (RoleID, FirstName, LastName, Username, Email, Contact_Number, Password_Hash, Account_Status) 
+=======
+INSERT INTO Users (RoleID, FirstName, LastName, Email, Contact_Number, Password_Hash, Account_Status) 
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
 VALUES (
     1, 
     'System', 
     'Administrator', 
+<<<<<<< HEAD
     'admin',
+=======
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     'admin@catarmandogpound.com', 
     '09170000001', 
     '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 
@@ -32,12 +39,19 @@ VALUES (
 );
 
 -- Staff User (Password: staff123)
+<<<<<<< HEAD
 INSERT INTO Users (RoleID, FirstName, LastName, Username, Email, Contact_Number, Password_Hash, Account_Status) 
+=======
+INSERT INTO Users (RoleID, FirstName, LastName, Email, Contact_Number, Password_Hash, Account_Status) 
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
 VALUES (
     2, 
     'Juan', 
     'Dela Cruz', 
+<<<<<<< HEAD
     'juan',
+=======
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     'staff@catarmandogpound.com', 
     '09170000002', 
     '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 
@@ -45,12 +59,19 @@ VALUES (
 );
 
 -- Veterinarian User (Password: vet123)
+<<<<<<< HEAD
 INSERT INTO Users (RoleID, FirstName, LastName, Username, Email, Contact_Number, Password_Hash, Account_Status) 
+=======
+INSERT INTO Users (RoleID, FirstName, LastName, Email, Contact_Number, Password_Hash, Account_Status) 
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
 VALUES (
     3, 
     'Maria', 
     'Santos', 
+<<<<<<< HEAD
     'maria',
+=======
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     'vet@catarmandogpound.com', 
     '09170000003', 
     '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 
@@ -58,12 +79,19 @@ VALUES (
 );
 
 -- Adopter User (Password: adopter123)
+<<<<<<< HEAD
 INSERT INTO Users (RoleID, FirstName, LastName, Username, Email, Contact_Number, Password_Hash, Account_Status) 
+=======
+INSERT INTO Users (RoleID, FirstName, LastName, Email, Contact_Number, Password_Hash, Account_Status) 
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
 VALUES (
     4, 
     'Pedro', 
     'Reyes', 
+<<<<<<< HEAD
     'pedro',
+=======
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     'adopter@example.com', 
     '09170000004', 
     '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 

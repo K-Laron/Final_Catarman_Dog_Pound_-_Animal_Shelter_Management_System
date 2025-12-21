@@ -95,7 +95,11 @@ class AuthController extends BaseController {
             'last_name' => 'required|max:50',
             'email' => 'required|email',
             'password' => 'required|min:8',
+<<<<<<< HEAD
             'contact_number' => 'phone'
+=======
+            'contact_number' => 'required|phone'
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
         ]);
         
         $email = $this->input('email');

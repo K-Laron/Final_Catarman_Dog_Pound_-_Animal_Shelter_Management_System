@@ -21,7 +21,11 @@ define('APP_VERSION', '1.0.0');
 // ============================================
 
 // Base URL for the API (update for your environment)
+<<<<<<< HEAD
 define('BASE_URL', 'http://' . ($_SERVER['HTTP_HOST'] ?? 'localhost:8000'));
+=======
+define('BASE_URL', 'http://localhost:8000');
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
 
 // Frontend URL (for CORS)
 define('FRONTEND_URL', 'http://localhost:3000');

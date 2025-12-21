@@ -27,7 +27,10 @@ CREATE TABLE IF NOT EXISTS Users (
     RoleID INT NOT NULL,
     FirstName VARCHAR(50) NOT NULL,
     LastName VARCHAR(50) NOT NULL,
+<<<<<<< HEAD
     Username VARCHAR(50) NOT NULL UNIQUE,
+=======
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     Email VARCHAR(100) NOT NULL UNIQUE,
     Contact_Number VARCHAR(20),
     Address TEXT,

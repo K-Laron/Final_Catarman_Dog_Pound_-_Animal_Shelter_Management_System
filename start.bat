@@ -10,10 +10,17 @@ if not exist "%PHP_BIN%" (
 echo ✅ Using PHP: %PHP_BIN%
 echo.
 echo 🚀 Starting Backend Server (Port 8000)...
+<<<<<<< HEAD
 start "Backend Server" /MIN "%PHP_BIN%" -S 0.0.0.0:8000 -t backend/public backend/public/index.php
 
 echo 🚀 Starting Frontend Server (Port 3000)...
 start "Frontend Server" /MIN "%PHP_BIN%" -S 0.0.0.0:3000 -t frontend
+=======
+start "Backend Server" /MIN "%PHP_BIN%" -S localhost:8000 -t backend/public backend/public/index.php
+
+echo 🚀 Starting Frontend Server (Port 3000)...
+start "Frontend Server" /MIN "%PHP_BIN%" -S localhost:3000 -t frontend
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
 
 echo.
 echo ✨ Application Launched!

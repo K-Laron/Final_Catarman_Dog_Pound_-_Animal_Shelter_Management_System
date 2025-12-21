@@ -35,8 +35,11 @@ const DashboardPage = {
      */
     async render() {
         if (Auth.isAdopter()) {
+<<<<<<< HEAD
             // Update header title
             Store.setCurrentPage('dashboard', 'Adoption Hub');
+=======
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
             return this.renderAdopterView();
         }
 
@@ -171,9 +174,15 @@ const DashboardPage = {
         return `
             <div class="page-header">
                 <div>
+<<<<<<< HEAD
                 <h1 class="page-title">Explore!</h1>
                 <p class="page-subtitle">Find your new best friend today.</p>
             </div>
+=======
+                    <h1 class="page-title">Welcome back!</h1>
+                    <p class="page-subtitle">Find your new best friend today.</p>
+                </div>
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
             </div>
 
             <!-- Featured/Recent Animals -->
@@ -182,7 +191,11 @@ const DashboardPage = {
                     <h2 class="text-xl font-bold">Newest Arrivals</h2>
                     <a href="/animals" class="btn btn-ghost btn-sm">Browse All</a>
                 </div>
+<<<<<<< HEAD
                 <div id="adopter-animals-grid" class="grid grid-cols-4 gap-6">
+=======
+                <div id="adopter-animals-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
                     ${Loading.skeleton('card', { count: 4 })}
                 </div>
             </div>
@@ -319,7 +332,11 @@ const DashboardPage = {
             return;
         }
 
+<<<<<<< HEAD
         container.innerHTML = this.data.recentAnimals.map(animal => Card.animal(animal, { square: true })).join('');
+=======
+        container.innerHTML = this.data.recentAnimals.map(animal => Card.animal(animal)).join('');
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     },
 
     /**

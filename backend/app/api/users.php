@@ -46,9 +46,12 @@ $router->post('/profile/avatar', 'UserController@uploadAvatar', ['*']);
 // Remove avatar
 $router->delete('/profile/avatar', 'UserController@removeAvatar', ['*']);
 
+<<<<<<< HEAD
 // Delete account
 $router->delete('/profile', 'UserController@deleteAccount', ['*']);
 
+=======
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
 // ============================================
 // ROLE ROUTES (Admin only)
 // ============================================

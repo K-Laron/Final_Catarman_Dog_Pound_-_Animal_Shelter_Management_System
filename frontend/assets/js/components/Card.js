@@ -88,16 +88,26 @@ const Card = {
     /**
      * Render animal card
      * @param {Object} animal
+<<<<<<< HEAD
      * @param {Object} options
      * @returns {string}
      */
     animal(animal, options = {}) {
         const { square = false } = options;
+=======
+     * @returns {string}
+     */
+    animal(animal) {
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
         const statusClass = Utils.getStatusBadgeClass(animal.Current_Status);
         const imageUrl = animal.Image_URL || 'assets/images/placeholder-animal.svg';
 
         return `
+<<<<<<< HEAD
             <div class="card card-hover animal-card ${square ? 'square' : ''}" onclick="Router.navigate('/animals/${animal.AnimalID}')">
+=======
+            <div class="card card-hover animal-card" onclick="Router.navigate('/animals/${animal.AnimalID}')">
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
                 <div class="animal-card-image">
                     <img src="${imageUrl}" alt="${animal.Name}" onerror="this.src='assets/images/placeholder-animal.svg'">
                     <span class="badge ${statusClass}" style="position: absolute; top: 12px; right: 12px;">
@@ -361,11 +371,14 @@ cardStyles.textContent = `
         object-fit: cover;
         transition: transform 0.3s ease;
     }
+<<<<<<< HEAD
 
     .animal-card.square .animal-card-image {
         height: auto;
         aspect-ratio: 1 / 1;
     }
+=======
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
     
     .animal-card:hover .animal-card-image img {
         transform: scale(1.05);

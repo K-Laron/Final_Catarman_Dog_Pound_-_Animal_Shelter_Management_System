@@ -9,7 +9,11 @@ const API = {
     /**
      * Base URL for API requests
      */
+<<<<<<< HEAD
     baseURL: `http://${window.location.hostname}:8000`,
+=======
+    baseURL: 'http://localhost:8000',
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
 
     /**
      * Default headers

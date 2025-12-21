@@ -947,7 +947,11 @@ const Utils = {
 
             // User statuses
             'Active': 'badge-success',
+<<<<<<< HEAD
             'Inactive': 'badge-warning',
+=======
+            'Inactive': 'badge-gray',
+>>>>>>> cff556a8cdb67121817a5d7719b6e8e786b811c1
             'Banned': 'badge-danger'
         };
 
