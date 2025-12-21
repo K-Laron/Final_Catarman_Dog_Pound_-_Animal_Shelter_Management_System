@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 // Load environment and config
 require_once __DIR__ . '/backend/app/config/database.php';
 

@@ -1,5 +1,5 @@
-﻿<?php
-define('BASE_PATH', __DIR__ . '/../backend');
+<?php
+define('BASE_PATH', __DIR__ . '/backend');
 define('APP_PATH', BASE_PATH . '/app');
 require_once APP_PATH . '/config/database.php';
 
@@ -84,7 +84,7 @@ try {
         echo "Updated Request #$reqId to User ID $uid\n";
     }
 
-    echo "âœ… Data diversity fix applied!\n";
+    echo "✅ Data diversity fix applied!\n";
 
 } catch (Exception $e) {
     echo "Error: " . $e->getMessage() . "\n";

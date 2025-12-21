@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 // Debug script for AdoptionController
 
 define('BASE_PATH', __DIR__);

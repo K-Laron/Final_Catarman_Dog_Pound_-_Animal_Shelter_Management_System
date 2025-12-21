@@ -1,6 +1,6 @@
-﻿<?php
+<?php
 // Define base paths consistent with the app
-define('BASE_PATH', __DIR__ . '/../backend');
+define('BASE_PATH', __DIR__ . '/backend');
 define('APP_PATH', BASE_PATH . '/app');
 
 // Mock config constants if needed
@@ -22,20 +22,20 @@ try {
     $user = $stmt->fetch(PDO::FETCH_ASSOC);
 
     if (!$user) {
-        echo "âŒ User found: NO\n";
+        echo "❌ User found: NO\n";
     } else {
-        echo "âœ… User found: YES (ID: " . $user['UserID'] . ")\n";
+        echo "✅ User found: YES (ID: " . $user['UserID'] . ")\n";
         echo "Stored Hash: " . $user['Password_Hash'] . "\n";
         
         $match = password_verify($password, $user['Password_Hash']);
         if ($match) {
-            echo "âœ… Password verify: MATCHES 'admin123'\n";
+            echo "✅ Password verify: MATCHES 'admin123'\n";
         } else {
-            echo "âŒ Password verify: DOES NOT MATCH 'admin123'\n";
+            echo "❌ Password verify: DOES NOT MATCH 'admin123'\n";
             
             // Test common defaults
             if (password_verify('password', $user['Password_Hash'])) {
-                echo "ðŸ’¡ IT MATCHES 'password' INSTEAD!\n";
+                echo "💡 IT MATCHES 'password' INSTEAD!\n";
             }
         }
     }

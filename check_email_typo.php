@@ -1,5 +1,5 @@
-﻿<?php
-define('BASE_PATH', __DIR__ . '/../backend');
+<?php
+define('BASE_PATH', __DIR__ . '/backend');
 define('APP_PATH', BASE_PATH . '/app');
 require_once APP_PATH . '/config/database.php';
 
@@ -20,14 +20,14 @@ try {
         $user = $stmt->fetch(PDO::FETCH_ASSOC);
 
         if ($user) {
-            echo "âœ… FOUND: $email (ID: " . $user['UserID'] . ")\n";
+            echo "✅ FOUND: $email (ID: " . $user['UserID'] . ")\n";
             if (password_verify('password', $user['Password_Hash'])) {
                 echo "   -> Password is 'password'\n";
             } elseif (password_verify('admin123', $user['Password_Hash'])) {
                 echo "   -> Password is 'admin123'\n";
             }
         } else {
-            echo "âŒ NOT FOUND: $email\n";
+            echo "❌ NOT FOUND: $email\n";
         }
     }
 
